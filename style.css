@@ -1,0 +1,45 @@
+body {
+	font-family:Verdana,Tahoma,Arial,Sans-Serif; font-size:11px;
+	background-color:#425D7A;
+	text-align: center;
+}
+
+#box {
+	padding: 15px 10px;
+	margin: 15px auto 25px auto;
+	width: 528px;
+	background-color: #516A88;
+	color: #DDDDDD;
+	border: 1px solid #000000;
+}
+
+#text {
+	width: 80%;
+	margin: 10px auto;
+	font-size: 14px;
+	text-align: center;
+	line-height: 24px;
+}
+
+#images {
+	list-style-type: none;
+	margin: 15px 0px 5px 0px;
+	width: 100%;
+	text-align: center;
+}
+
+#images img{
+	margin: 5px 10px;
+}
+
+#note{
+	color: #324860;
+	margin: 25px auto 35px auto;
+	width: 500px;
+	text-align: center;
+	font-size: 9px;
+}
+
+#banner{
+	margin: 200px auto 0px auto;
+}
